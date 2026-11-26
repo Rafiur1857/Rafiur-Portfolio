@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Projects and UI/UX Mockup Showcase by Md. Rafiur Rahman." />
+  <title>Projects &amp; UI/UX Showcase | Md. Rafiur Rahman</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="ambient-bg" aria-hidden="true">
+    <span class="glow-orb orb-1"></span>
+    <span class="glow-orb orb-2"></span>
+  </div>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="nav-logo">
+        <img src="images/profile-hero.jpg" alt="Md. Rafiur Rahman" class="nav-avatar" />
+        <span>Rafiur<span class="text-accent">.</span></span>
+      </a>
+
+      <div class="nav-right">
+        <nav class="nav-menu" id="navMenu" aria-label="Primary Navigation">
+          <ul class="nav-list">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="projects.html" class="nav-link active" aria-current="page">Projects</a></li>
+            <li><a href="achievements.html" class="nav-link">Achievements</a></li>
+            <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <button class="theme-toggle" id="themeToggle" aria-label="Switch Theme">
+          <i class="fa-solid fa-sun"></i>
+        </button>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu" aria-expanded="false">
+          <span class="hamburger"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="nav-backdrop" id="navBackdrop"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container reveal">
+        <span class="kicker">Real Builds &amp; Interactive Design</span>
+        <h1 class="page-title">Projects &amp; UI/UX Showcase</h1>
+        <p class="section-desc">
+          Explore my verified Google Sites portals, GitHub simulation project, and a 10-slide UI/UX mockup gallery.
+        </p>
+        <div class="page-hero-actions">
+          <a href="https://github.com/Rafiur1857" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+            <i class="fa-brands fa-github"></i>
+            <span>Visit GitHub Profile</span>
+          </a>
+          <a href="https://sites.google.com/diu.edu.bd/mdrafiurrahman/profile" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+            <i class="fa-solid fa-globe"></i>
+            <span>Visit Google Sites Portfolio</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Strict 3-Tab Filter -->
+        <div class="filter-tabs reveal" role="tablist" aria-label="Project Categories">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="web">Web &amp; Software</button>
+          <button class="filter-btn" data-filter="uiux">UI/UX</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- 1. Bondhon (Web & Software) -->
+          <article class="project-case-card glass-card hover-zoom reveal" data-category="web">
+            <div class="img-frame">
+              <img src="images/project-bondhon.jpg" alt="Bondhon Project Preview" />
+              <span class="project-category-badge">Web &amp; Software</span>
+            </div>
+            <div class="case-body">
+              <h3>Bondhon — Team AdHoc Software Terminal Portal</h3>
+              <p class="case-desc">
+                Developed with Team "AdHoc" for the DIU 2nd Semester Data Structure Project Contest, Bondhon transforms Google Sites into an organized, software-terminal style web hub that won <strong>1st Runners-up</strong> in the Dean's contest for its clarity, structure, and seamless user flow.
+              </p>
+              <div class="case-meta">
+                <div><strong>Role:</strong> UI/UX Architect &amp; Team Collaborator (Team AdHoc)</div>
+                <div><strong>Tech &amp; Tools:</strong> Google Sites, Information Architecture, Visual Hierarchy</div>
+              </div>
+              <div class="case-actions">
+                <a href="https://sites.google.com/view/adhocbondhon/home" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                  <span>Live Project</span>
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Dorapocket (Web & Software) -->
+          <article class="project-case-card glass-card hover-zoom reveal" data-category="web">
+            <div class="img-frame">
+              <img src="images/project-dorapocket.jpg" alt="Dorapocket Project Preview" />
+              <span class="project-category-badge">Web &amp; Software</span>
+            </div>
+            <div class="case-body">
+              <h3>Dorapocket — DIU Academic &amp; OOP Resource Hub</h3>
+              <p class="case-desc">
+                An all-in-one academic utility portal built on DIU Google Sites for Object-Oriented Programming and student coursework. Designed to minimize navigation friction by grouping modules, resources, and team artifacts under an intuitive pocket-style layout.
+              </p>
+              <div class="case-meta">
+                <div><strong>Role:</strong> UX Designer &amp; Portal Structuring Lead</div>
+                <div><strong>Tech &amp; Tools:</strong> DIU Google Sites, Canva, Navigation UX</div>
+              </div>
+              <div class="case-actions">
+                <a href="https://sites.google.com/diu.edu.bd/adhochoop/home" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                  <span>Live Project</span>
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Quantum Boiling Heat Simulator (UI/UX only, unwanted wrong image removed) -->
+          <article class="project-case-card glass-card reveal" data-category="uiux">
+            <div class="simulator-banner">
+              <div class="sim-icon-ring"><i class="fa-solid fa-atom"></i></div>
+              <span class="sim-label">CSE441 &bull; Interactive Simulation UI</span>
+              <span class="sim-sub">Quantum Boiling Heat Flux Simulator</span>
+            </div>
+            <div class="case-body">
+              <h3>Quantum Boiling Heat Simulator (CSE441)</h3>
+              <p class="case-desc">
+                CSE441 UI/UX Design course project engineered to make complex boiling heat flux calculations and thermal behavior visually intuitive. Features clean parameter controls, responsive visual feedback, and accessible UI states hosted live via GitHub Pages.
+              </p>
+              <div class="case-meta">
+                <div><strong>Role:</strong> UI/UX Designer &amp; Frontend Developer</div>
+                <div><strong>Tech &amp; Tools:</strong> HTML5, CSS3, JavaScript, UI/UX Prototyping</div>
+              </div>
+              <div class="case-actions">
+                <a href="https://rafiur1857.github.io/QUANTUM-BOILING-HEAT-FLUX-SIMULATOR-CSE441-UI-UX-Design-Project-/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                  <span>Open Live Simulator</span>
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+                <a href="https://github.com/Rafiur1857/QUANTUM-BOILING-HEAT-FLUX-SIMULATOR-CSE441-UI-UX-Design-Project-" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                  <i class="fa-brands fa-github"></i>
+                  <span>View Repository</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10-Slide UI/UX Mockup Slider -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="carousel-top reveal">
+          <div>
+            <span class="kicker">Visual Showcase</span>
+            <h2 class="section-title">UI/UX Mockup Slider (10 Designs)</h2>
+            <p class="section-desc">Click any mockup to inspect it in full-screen Lightbox mode.</p>
+          </div>
+          <div class="carousel-controls">
+            <button class="carousel-btn" id="prevSlide" aria-label="Previous Mockup"><i class="fa-solid fa-chevron-left"></i></button>
+            <button class="carousel-btn" id="nextSlide" aria-label="Next Mockup"><i class="fa-solid fa-chevron-right"></i></button>
+          </div>
+        </div>
+
+        <div class="carousel-container reveal" id="uiuxCarousel">
+          <div class="carousel-track">
+            <div class="carousel-slide">
+              <img src="images/uiux-1.jpg" alt="UI/UX Mockup 01" class="lightbox-trigger" data-caption="UI/UX Mockup 01 — Mobile &amp; Web Interface Concept" />
+              <div class="slide-caption"><h4>Mockup 01 — Mobile &amp; Web Interface Concept</h4></div>
+            </div>
+            <div class="carousel-slide">
+              <img src="images/uiux-2.jpg" alt="UI/UX Mockup 02" class="lightbox-trigger" data-caption="UI/UX Mockup 02 — User Flow &amp; Design System" />
+              <div class="slide-caption"><h4>Mockup 02 — User Flow &amp; Design System</h4></div>
+            </div>
+            <div class="carousel-slide">
+              <img src="images/uiux-3.jpg" alt="UI/UX Mockup 03" class="lightbox-trigger" data-caption="UI/UX Mockup 03 — Interactive Dashboard Concept" />
+              <div class="slide-caption"><h4>Mockup 03 — Interactive Dashboard Concept</h4></div>
+            </div>
+            <div class="carousel-slide">
+              <img src="images/uiux-4.jpg" alt="UI/UX Mockup 04" class="lightbox-trigger" data-caption="UI/UX Mockup 04 — Mobile App Screen Layout" />
+              <div class="slide-caption"><h4>Mockup 04 — Mobile App Screen Layout</h4></div>
+            </div>
+            <div class="carousel-slide">
+              <img src="images/uiux-5.jpg" alt="UI/UX Mockup 05" class="lightbox-trigger" data-caption="UI/UX Mockup 05 — Landing Page Visual Hierarchy" />
+              <div class="slide-caption"><h4>Mockup 05 — Landing Page Visual Hierarchy</h4></div>
+            </div>
+            <div class="carousel-slide">
+              <img src="images/uiux-6.jpg" alt="UI/UX Mockup 06" class="lightbox-trigger" data-caption="UI/UX Mockup 06 — High-Fidelity Interface Exploration" />
+              <div class="slide-caption"><h4>Mockup 06 — High-Fidelity Interface Exploration</h4></div>
+            </div>
+            <div class="carousel-slide">
+              <img src="images/uiux-7.jpg" alt="UI/UX Mockup 07" class="lightbox-trigger" data-caption="UI/UX Mockup 07 — Component Library &amp; Typography" />
+              <div class="slide-caption"><h4>Mockup 07 — Component Library &amp; Typography</h4></div>
+            </div>
+            <div class="carousel-slide">
+              <img src="images/uiux-8.jpg" alt="UI/UX Mockup 08" class="lightbox-trigger" data-caption="UI/UX Mockup 08 — Mobile Onboarding Experience" />
+              <div class="slide-caption"><h4>Mockup 08 — Mobile Onboarding Experience</h4></div>
+            </div>
+            <div class="carousel-slide">
+              <img src="images/uiux-9.jpg" alt="UI/UX Mockup 09" class="lightbox-trigger" data-caption="UI/UX Mockup 09 — Web Portal Navigation Concept" />
+              <div class="slide-caption"><h4>Mockup 09 — Web Portal Navigation Concept</h4></div>
+            </div>
+            <div class="carousel-slide">
+              <img src="images/uiux-10.jpg" alt="UI/UX Mockup 10" class="lightbox-trigger" data-caption="UI/UX Mockup 10 — Visual UI Case Study Presentation" />
+              <div class="slide-caption"><h4>Mockup 10 — Visual UI Case Study Presentation</h4></div>
+            </div>
+          </div>
+          <div class="carousel-dots" id="carouselDots"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="signature">Rafiur Rahman</p>
+      <p class="text-muted">UX/UI Designer &bull; Software Engineering Student &bull; Visual Creator</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="achievements.html">Achievements</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-bottom">
+        <p>Copyright &copy; 2026 Md. Rafiur Rahman. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Mockup Preview">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close Lightbox"><i class="fa-solid fa-xmark"></i></button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous Image"><i class="fa-solid fa-chevron-left"></i></button>
+    <div class="lightbox-content">
+      <img src="" alt="" id="lightboxImg" />
+      <p id="lightboxCaption"></p>
+    </div>
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next Image"><i class="fa-solid fa-chevron-right"></i></button>
+  </div>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to Top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
